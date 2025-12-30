@@ -6,13 +6,13 @@ public class OOPSBannerApp {
 		
 		System.out.println("OOPS");
 		
-		System.out.println("  *****   "+"********  "+"********  "+"********* ");
-		System.out.println(" *     *  "+"*       * "+"*       * "+"*         ");
+		System.out.println("  *****   "+"  *****   "+"********  "+"********* ");
+		System.out.println(" *     *  "+" *     *  "+"*       * "+"*         ");
 		System.out.println("*       * "+"*       * "+"*       * "+"*         ");
-		System.out.println("*       * "+"********  "+"********  "+"********* ");
-		System.out.println("*       * "+"*         "+"*         "+"        * ");
-		System.out.println(" *     *  "+"*         "+"*         "+"        * ");
-		System.out.println("  *****   "+"*         "+"*         "+"********* ");
+		System.out.println("*       * "+"*       * "+"********  "+"********* ");
+		System.out.println("*       * "+"*       * "+"*         "+"        * ");
+		System.out.println(" *     *  "+" *     *  "+"*         "+"        * ");
+		System.out.println("  *****   "+"  *****   "+"*         "+"********* ");
 
 	}
 
